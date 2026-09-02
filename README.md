@@ -71,7 +71,3 @@ e_chord.wav
 g_chord.wav
 d_chord.wav
 ```
-
-Also test non-chord/random guitar recordings.
-
-The next improvement should be evaluated on your real recordings before adding more chords.
