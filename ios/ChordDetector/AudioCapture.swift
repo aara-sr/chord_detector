@@ -5,7 +5,7 @@ import AVFoundation
 /// The tap is installed in the input node's own format (asking for a different
 /// format on the tap crashes on device). An AVAudioConverter then resamples to
 /// the rate the Core ML model expects.
-nonisolated final class AudioCapture: @unchecked Sendable {
+final class AudioCapture: @unchecked Sendable {
     /// Must match SAMPLE_RATE in ios/model/chord_model.py.
     static let sampleRate: Double = 11025
 

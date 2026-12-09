@@ -15,7 +15,7 @@ struct ChordResult: Sendable {
 ///
 /// Feed it samples from any thread with `append(_:)`. Every `updateInterval`
 /// seconds of new audio it runs the model on its own queue and reports back.
-nonisolated final class ChordRecognizer: @unchecked Sendable {
+final class ChordRecognizer: @unchecked Sendable {
     // Must match ios/model/chord_model.py.
     static let windowSamples = 11025
     static let labels = ["C major", "E major", "G major", "D major", "E minor"]

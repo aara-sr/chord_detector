@@ -1,2 +1,8 @@
 __pycache__/
 .venv/
+
+# Xcode per-user and build files
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
