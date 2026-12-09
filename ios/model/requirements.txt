@@ -1,0 +1,7 @@
+# Use Python 3.12 (torch 2.7.0 has no wheels for newer Pythons).
+# torch 2.7.0 is the newest version coremltools 9.0 is tested with.
+torch==2.7.0
+coremltools==9.0
+numpy>=1.26,<2.3
+librosa>=0.10.2
+soundfile>=0.12
